@@ -14,6 +14,6 @@ A poster, describing statistical properties of findings from the M1 project, is 
 ##  Module 3: Bern Winter School on Machine Learning (4 days)
 A machine-learning application for using crowd-courced data for identifying hailstorms over Switzerland, has been proposed and performed. A project proposal, project report and all project data are presented.
 ##  Module 4: Ethics and best practices, Version Control Systems, IT security, Software documentation, Free and Open Source Licensing (4 days)
-There is no particular documents here; thin GitHUB repository and related documentation were developed as part of this module. 
+There is no particular documents here; this GitHub repository and related documentation were developed as part of this module. 
 ##  Module 5: Peer Consulting, Peer Knowledge Transfer
 A peer consulting report in PDF
