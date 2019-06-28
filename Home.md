@@ -12,7 +12,7 @@ A Jupyter Notebooks-based analysis of correlation of hailstorm-related variables
 ##  Module 2: Statistical Inference for Data Science (4 days)
 A poster, describing statistical properties of findings from the M1 project, is presented.
 ##  Module 3: Bern Winter School on Machine Learning (4 days)
-A machine-learning application for using crowd-courced data for identifying hailstorms over Switzerland, has been proposed and performed. A project proposal, project report and all project data are presented.
+A machine-learning application for using crowd-sourced data for identifying hailstorms over Switzerland, has been proposed and performed. A project proposal, project report and all project data are presented.
 ##  Module 4: Ethics and best practices, Version Control Systems, IT security, Software documentation, Free and Open Source Licensing (4 days)
 There is no particular documents here; this GitHub repository and related documentation were developed as part of this module. 
 ##  Module 5: Peer Consulting, Peer Knowledge Transfer
